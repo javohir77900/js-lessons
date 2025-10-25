@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Math metodlari</title>
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+        color: #0d47a1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 20px;
+        line-height: 1.6;
+      }
+
+      h1 {
+        color: #0d47a1;
+        margin-bottom: 25px;
+        font-size: 2rem;
+        text-align: center;
+      }
+
+      .card {
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        width: 90%;
+        max-width: 600px;
+        margin-bottom: 20px;
+        transition: transform 0.3s ease;
+      }
+
+      .card:hover {
+        transform: scale(1.03);
+      }
+
+      h2 {
+        color: #1976d2;
+        margin-bottom: 10px;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      .example {
+        background: #e3f2fd;
+        padding: 10px;
+        border-radius: 8px;
+        margin-top: 10px;
+        font-family: monospace;
+        color: #0d47a1;
+      }
+
+      .footer {
+        margin-top: 30px;
+        font-size: 0.9rem;
+        color: #1565c0;
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+    <h1> Math metodlari haqida</h1>
+
+    <div class="card">
+      <h2>Math nima?</h2>
+      <p>
+        <b>Math</b> — bu JavaScriptda ichki obyekt bo‘lib, u orqali raqamlar
+        ustida turli hisob-kitoblar qilish mumkin. U funksiyalar (metodlar)
+        orqali ishlaydi.
+      </p>
+      <div class="example">Masalan: Math.min(), Math.max(), Math.round(), Math.random()</div>
+    </div>
+
+    <div class="card">
+      <h2>Math.min() va Math.max()</h2>
+      <p>
+        <b>Math.min()</b> eng kichik sonni topadi,  
+        <b>Math.max()</b> esa eng kattasini topadi.
+      </p>
+      <div class="example">
+        Math.min(5, 2, 8, 1) → 1 <br />
+        Math.max(5, 2, 8, 1) → 8
+      </div>
+    </div>
+
+    <div class="card">
+      <h2> Math.random()</h2>
+      <p>
+        0 dan 1 gacha <b>tasodifiy son</b> chiqaradi. Har safar natija
+        boshqacha bo‘ladi.
+      </p>
+      <div class="example">Math.random() → 0.5347 (har safar o‘zgaradi)</div>
+    </div>
+
+    <div class="card">
+      <h2> Math.round(), Math.floor(), Math.ceil()</h2>
+      <p>Bu metodlar sonlarni yaxlitlash uchun ishlatiladi:</p>
+      <div class="example">
+        Math.round(4.6) → 5 (yaqin butun son) <br />
+        Math.floor(4.9) → 4 (pastga qarab) <br />
+        Math.ceil(4.1) → 5 (tepaga qarab)
+      </div>
+    </div>
+
+    <div class="card">
+      <h2> Math.pow() va Math.sqrt()</h2>
+      <p>
+        <b>Math.pow()</b> sonni darajaga oshiradi,  
+        <b>Math.sqrt()</b> esa ildizini oladi.
+      </p>
+      <div class="example">
+        Math.pow(3, 2) → 9 <br />
+        Math.sqrt(9) → 3
+      </div>
+    </div>
+
+    <div class="card">
+      <h2> Qisqacha xulosa</h2>
+      <p><b>Math.min()</b> – eng kichik sonni topadi.</p>
+      <p><b>Math.max()</b> – eng katta sonni topadi.</p>
+      <p><b>Math.random()</b> – tasodifiy son beradi.</p>
+      <p><b>Math.round()</b> – yaqin butun songa yaxlitlaydi.</p>
+      <p><b>Math.floor()</b> – pastga qarab yaxlitlaydi.</p>
+      <p><b>Math.ceil()</b> – tepaga qarab yaxlitlaydi.</p>
+      <p><b>Math.pow()</b> – darajaga oshiradi.</p>
+      <p><b>Math.sqrt()</b> – ildizini oladi.</p>
+    </div>
+
+  
+  </body>
+</html>

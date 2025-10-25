@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>reduce() metodi</title>
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #f3e5f5, #e1bee7);
+        color: #4a148c;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 20px;
+        line-height: 1.6;
+      }
+
+      h1 {
+        color: #6a1b9a;
+        margin-bottom: 25px;
+        font-size: 2rem;
+        text-align: center;
+      }
+
+      .card {
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        width: 90%;
+        max-width: 600px;
+        margin-bottom: 20px;
+        transition: transform 0.3s ease;
+      }
+
+      .card:hover {
+        transform: scale(1.03);
+      }
+
+      h2 {
+        color: #8e24aa;
+        margin-bottom: 10px;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      .example {
+        background: #f3e5f5;
+        padding: 10px;
+        border-radius: 8px;
+        margin-top: 10px;
+        font-family: monospace;
+        color: #4a148c;
+      }
+
+      .footer {
+        margin-top: 30px;
+        font-size: 0.9rem;
+        color: #6a1b9a;
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+    <h1> reduce() metodi</h1>
+
+    <div class="card">
+      <h2>reduce() nima?</h2>
+      <p>
+        <b>reduce()</b> — bu massivdagi barcha elementlarni bitta qiymatga
+        keltiradigan metod. Ya’ni u har bir elementni aylantirib chiqadi va
+        natijani jamlab boradi.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2> Eng oddiy misol</h2>
+      <p>Massivdagi sonlarni yig‘indisini topamiz:</p>
+      <div class="example">
+        let sonlar = [1, 2, 3, 4, 5]; <br />
+        let natija = sonlar.reduce((yigindi, son) => yigindi + son, 0); <br />
+        console.log(natija); // 15
+      </div>
+      <p>
+        Bu yerda:
+        <b>yigindi</b> — har safar jamlanayotgan qiymat, <b>son</b> — har bir
+        element, <b>0</b> — boshlang‘ich qiymat.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2> Misol: eng katta sonni topish</h2>
+      <div class="example">
+        let arr = [3, 7, 1, 9, 4]; <br />
+        let max = arr.reduce((katta, son) => (son &gt; katta ? son : katta));
+        <br />
+        console.log(max); // 9
+      </div>
+      <p>
+        Har safar yangi sonni avvalgisidan solishtirib, eng kattasini oladi.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2> Misol: massivni bitta matnga aylantirish</h2>
+      <div class="example">
+        let sozlar = ["Salom", "Javohir", "!", "JSni", "zo‘r",
+        "o‘rganayapsan!"]; <br />
+        let matn = sozlar.reduce((a, b) => a + " " + b); <br />
+        console.log(matn);
+      </div>
+      <p>
+        Bu usul yordamida massivdagi so‘zlarni bir butun jumlaga aylantirish
+        mumkin.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Qisqacha xulosa</h2>
+      <p>
+        <b>reduce()</b> — massivni aylantiradi va natijani bitta qiymatga
+        keltiradi.
+      </p>
+      <p>
+        <b>Masalan:</b> yig‘indi, o‘rtacha, eng katta, eng kichik, matn, obyekt
+        va boshqalar.
+      </p>
+      <p>
+        Deyarli har qanday hisobni reduce() orqali qisqaroq yozish mumkin.
+      </p>
+    </div>
+
+   
+  </body>
+</html>

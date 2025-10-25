@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Min va Max tushunchasi</title>
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #fffde7, #fff9c4);
+        color: #795548;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 20px;
+        line-height: 1.6;
+      }
+
+      h1 {
+        color: #5d4037;
+        margin-bottom: 25px;
+        font-size: 2rem;
+        text-align: center;
+      }
+
+      .card {
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        width: 90%;
+        max-width: 600px;
+        margin-bottom: 20px;
+        transition: transform 0.3s ease;
+      }
+
+      .card:hover {
+        transform: scale(1.03);
+      }
+
+      h2 {
+        color: #8d6e63;
+        margin-bottom: 10px;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      .example {
+        background: #fff8e1;
+        padding: 10px;
+        border-radius: 8px;
+        margin-top: 10px;
+        font-family: monospace;
+        color: #5d4037;
+      }
+
+      .footer {
+        margin-top: 30px;
+        font-size: 0.9rem;
+        color: #6d4c41;
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+    <h1> Min va Max tushunchasi</h1>
+
+    <div class="card">
+      <h2> Min va Max nima?</h2>
+      <p>
+        JavaScript’da <b>min</b> eng kichik sonni topadi, <b>max</b> esa eng
+        katta sonni topadi. Buni ikki xil yo‘l bilan qilish mumkin:
+      </p>
+    </div>
+
+    <div class="card">
+      <h2> Math metodlari bilan</h2>
+      <p>
+        Bu usulda tayyor <b>Math.min()</b> va <b>Math.max()</b> funksiyalaridan
+        foydalanamiz.
+      </p>
+      <div class="example">
+        let arr = [5, 2, 8, 1, 10]; <br />
+        let min = Math.min(...arr); <br />
+        let max = Math.max(...arr); <br /><br />
+        console.log(min);   <br />
+        console.log(max);  
+      </div>
+      <p>
+        Bu eng oson va qisqa usul. Faqat <code>...</code> (spread operator)
+        yordamida massiv ichidagi qiymatlar olinadi.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2> Math metodlarisiz (for va if bilan)</h2>
+      <p>
+        Bu usulda biz o‘zimiz <b>for</b> sikli yordamida har bir elementni
+        solishtiramiz.
+      </p>
+      <div class="example">
+        let arr = [5, 2, 8, 1, 10]; <br />
+        let min = arr[0]; <br />
+        let max = arr[0]; <br /><br />
+
+        for (let i = 1; i &lt; arr.length; i++) { <br />
+        &nbsp;&nbsp;if (arr[i] &lt; min) min = arr[i]; <br />
+        &nbsp;&nbsp;if (arr[i] &gt; max) max = arr[i]; <br />
+        } <br /><br />
+
+        console.log(min);   <br />
+        console.log(max);  
+      </div>
+      <p>
+        Bu usulda hech qanday tayyor metod ishlatilmaydi — hammasi qo‘lda
+        solishtiriladi.
+      </p>
+    </div>
+
+   
+
+    
+  </body>
+</html>

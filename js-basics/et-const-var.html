@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>let, const, var farqi</title>
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #f1f8e9, #a5d6a7);
+        color: #1b5e20;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 20px;
+        line-height: 1.6;
+      }
+
+      h1 {
+        color: #2e7d32;
+        margin-bottom: 20px;
+        font-size: 2rem;
+      }
+
+      .card {
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        width: 90%;
+        max-width: 600px;
+        margin-bottom: 20px;
+        transition: transform 0.3s ease;
+      }
+
+      .card:hover {
+        transform: scale(1.03);
+      }
+
+      h2 {
+        color: #388e3c;
+        margin-bottom: 10px;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      .example {
+        background: #e8f5e9;
+        padding: 10px;
+        border-radius: 8px;
+        margin-top: 10px;
+        font-family: monospace;
+        color: #2e7d32;
+      }
+
+      .footer {
+        margin-top: 30px;
+        font-size: 0.9rem;
+        color: #33691e;
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+    <h1> let, const va var farqi</h1>
+
+    <div class="card">
+      <h2>var</h2>
+      <p>
+        Eski usulda ishlatiladi. Uni qayta yozish ham, qiymatini o‘zgartirish
+        ham mumkin. Lekin ba’zan chalkash ishlaydi, chunki hamma joyda
+        ko‘rinadi.
+      </p>
+      <div class="example">var ism = "Ali"; ism = "Vali";</div>
+    </div>
+
+    <div class="card">
+      <h2>let</h2>
+      <p>
+        Zamonaviy usul. Bir marta e’lon qilinadi, lekin qiymatini o‘zgartirish
+        mumkin. Faqat ichida yozilgan joyida ishlaydi.
+      </p>
+      <div class="example">let yosh = 15; yosh = 16;</div>
+    </div>
+
+    <div class="card">
+      <h2>const</h2>
+      <p>
+        O‘zgarmas o‘zgaruvchi. Faqat bir marta yoziladi va qiymatini o‘zgartirib
+        bo‘lmaydi.
+      </p>
+      <div class="example">
+        const shahar = "Toshkent"; shahar = "Samarqand";
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Qisqacha xulosa</h2>
+      <p><b>var</b> eski chalkash.</p>
+      <p><b>let</b> o‘zgaradigan qiymatlar uchun.</p>
+      <p><b>const</b> o‘zgarmaydigan qiymatlar uchun.</p>
+    </div>
+
+   
+  </body>
+</html>
